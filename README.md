@@ -3,24 +3,24 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d1a,100:7C3AED&height=180&section=header&text=Andr%C3%A9s%20Camilo&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080C14,100:2563EB&height=180&section=header&text=Andr%C3%A9s%20Camilo&fontSize=40&fontColor=FFFFFF&animation=fadeIn"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Systems+Engineering+Student;Junior+Software+Developer;Mobile+%26+Web+Development;Artificial+Intelligence;Turning+ideas+into+digital+experiences" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Systems+Engineering+Student;Junior+Software+Developer;Mobile+%26+Web+Development;Artificial+Intelligence;Turning+ideas+into+digital+experiences" alt="Typing SVG"/>
 </a>
 
 <br>
 
 <a href="mailto:andresaccg@icloud.co">
-  <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=icloud&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=icloud&logoColor=white"/>
 </a>
 <a href="https://github.com/TU_USUARIO">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<!-- Agrega tu enlace de LinkedIn cuando esté disponible.
+<!--
 <a href="TU_LINKEDIN">
-  <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logoColor=white"/>
 </a>
 -->
 
@@ -90,36 +90,36 @@ philosophy: "Learn. Build. Improve. Repeat."
 
 ### Programming languages
 
-![Python](https://img.shields.io/badge/Python-171321?style=for-the-badge&logo=python&logoColor=A78BFA)
-![C++](https://img.shields.io/badge/C++-171321?style=for-the-badge&logo=cplusplus&logoColor=A78BFA)
-![Kotlin](https://img.shields.io/badge/Kotlin-171321?style=for-the-badge&logo=kotlin&logoColor=A78BFA)
-![Swift](https://img.shields.io/badge/Swift-171321?style=for-the-badge&logo=swift&logoColor=A78BFA)
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=60A5FA)
+![C++](https://img.shields.io/badge/C%2B%2B-111827?style=for-the-badge&logo=cplusplus&logoColor=60A5FA)
+![Kotlin](https://img.shields.io/badge/Kotlin-111827?style=for-the-badge&logo=kotlin&logoColor=60A5FA)
+![Swift](https://img.shields.io/badge/Swift-111827?style=for-the-badge&logo=swift&logoColor=60A5FA)
 
 ### Frameworks
 
-![Flutter](https://img.shields.io/badge/Flutter-171321?style=for-the-badge&logo=flutter&logoColor=A78BFA)
-![Next.js](https://img.shields.io/badge/Next.js-171321?style=for-the-badge&logo=nextdotjs&logoColor=A78BFA)
+![Flutter](https://img.shields.io/badge/Flutter-111827?style=for-the-badge&logo=flutter&logoColor=60A5FA)
+![Next.js](https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=60A5FA)
 
 ### Databases
 
-![MySQL](https://img.shields.io/badge/MySQL-171321?style=for-the-badge&logo=mysql&logoColor=A78BFA)
-![SQL Server](https://img.shields.io/badge/SQL_Server-171321?style=for-the-badge&logoColor=A78BFA)
-![SQLite](https://img.shields.io/badge/SQLite-171321?style=for-the-badge&logo=sqlite&logoColor=A78BFA)
-![Firebase](https://img.shields.io/badge/Firebase-171321?style=for-the-badge&logo=firebase&logoColor=A78BFA)
+![MySQL](https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=60A5FA)
+![SQL Server](https://img.shields.io/badge/SQL_Server-111827?style=for-the-badge&logoColor=60A5FA)
+![SQLite](https://img.shields.io/badge/SQLite-111827?style=for-the-badge&logo=sqlite&logoColor=60A5FA)
+![Firebase](https://img.shields.io/badge/Firebase-111827?style=for-the-badge&logo=firebase&logoColor=60A5FA)
 
 ### Cloud & infrastructure
 
-![AWS](https://img.shields.io/badge/AWS-171321?style=for-the-badge&logoColor=A78BFA)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-171321?style=for-the-badge&logo=googlecloud&logoColor=A78BFA)
-![Azure](https://img.shields.io/badge/Azure-171321?style=for-the-badge&logoColor=A78BFA)
-![Docker](https://img.shields.io/badge/Docker-171321?style=for-the-badge&logo=docker&logoColor=A78BFA)
-![Vercel](https://img.shields.io/badge/Vercel-171321?style=for-the-badge&logo=vercel&logoColor=A78BFA)
+![AWS](https://img.shields.io/badge/AWS-111827?style=for-the-badge&logoColor=60A5FA)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-111827?style=for-the-badge&logo=googlecloud&logoColor=60A5FA)
+![Azure](https://img.shields.io/badge/Azure-111827?style=for-the-badge&logoColor=60A5FA)
+![Docker](https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=60A5FA)
+![Vercel](https://img.shields.io/badge/Vercel-111827?style=for-the-badge&logo=vercel&logoColor=60A5FA)
 
 ### Development tools
 
-![Git](https://img.shields.io/badge/Git-171321?style=for-the-badge&logo=git&logoColor=A78BFA)
-![GitHub](https://img.shields.io/badge/GitHub-171321?style=for-the-badge&logo=github&logoColor=A78BFA)
-![Linux](https://img.shields.io/badge/Linux-171321?style=for-the-badge&logo=linux&logoColor=A78BFA)
+![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=60A5FA)
+![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=60A5FA)
+![Linux](https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=60A5FA)
 
 </div>
 
@@ -151,12 +151,12 @@ philosophy: "Learn. Build. Improve. Repeat."
 
 <h3>Novar Aur</h3>
 
-![Project](https://img.shields.io/badge/Featured_Project-7C3AED?style=for-the-badge)
+![Project](https://img.shields.io/badge/Featured_Project-2563EB?style=for-the-badge)
 
 </div>
 
 <!--
-Agrega aquí la descripción real de Novar Aur,
+Agrega aquí la descripción de Novar Aur,
 las tecnologías utilizadas y el enlace al repositorio.
 -->
 
@@ -174,8 +174,8 @@ Undergraduate Student / Estudiante universitario
 
 Cybersecurity training / Formación en ciberseguridad.
 
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-171321?style=for-the-badge&logo=hackthebox&logoColor=A78BFA)
-![SENA](https://img.shields.io/badge/SENA-7C3AED?style=for-the-badge&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-111827?style=for-the-badge&logo=hackthebox&logoColor=60A5FA)
+![SENA](https://img.shields.io/badge/SENA-2563EB?style=for-the-badge&logoColor=white)
 
 ---
 
@@ -185,13 +185,13 @@ Cybersecurity training / Formación en ciberseguridad.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=FFFFFF&rank_icon=github&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=2563EB&text_color=FFFFFF&rank_icon=github&include_all_commits=true"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=FFFFFF&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=TU_USUARIO&hide_border=true&background=0D1117&ring=2563EB&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=FFFFFF&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
 
 <br>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF&langs_count=8"/>
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=FFFFFF&langs_count=8"/>
 
 </div>
 
@@ -203,7 +203,7 @@ Cybersecurity training / Formación en ciberseguridad.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&bg_color=0D1117&color=60A5FA&line=2563EB&point=FFFFFF&area=true&area_color=2563EB&hide_border=true"/>
 
 </div>
 
@@ -238,11 +238,11 @@ Abierto al aprendizaje, la colaboración y nuevas oportunidades internacionales.
 <br>
 
 <a href="mailto:andresaccg@icloud.co">
-  <img src="https://img.shields.io/badge/Contact_me-7C3AED?style=for-the-badge&logo=icloud&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Contact_me-2563EB?style=for-the-badge&logo=icloud&logoColor=white"/>
 </a>
 
 <a href="https://github.com/TU_USUARIO">
-  <img src="https://img.shields.io/badge/Follow_me-171321?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Follow_me-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br><br>
@@ -251,11 +251,10 @@ Abierto al aprendizaje, la colaboración y nuevas oportunidades internacionales.
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=Profile+views&color=7C3AED&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=Profile+views&color=2563EB&style=flat-square"/>
 
 </div>
 
 <!-- FOOTER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d1a,100:7C3AED&height=120&section=footer"/>
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080C14,100:2563EB&height=120&section=footer"/>
